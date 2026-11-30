@@ -26,7 +26,7 @@ int main() {
     vector<vector<int>> dist(n + 1, vector<int>(n + 1, -1));
     queue<pair<int, int>> q;
 
-    dist[n] = 0;
+    dist[1][n] = 0;
     q.push({1, n});
 
     int ans = 1e9;
